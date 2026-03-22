@@ -1,0 +1,2 @@
+Organism,Total_Parameters,Glycolysis_Params,TCA_Params,Glycolysis_Error_%,TCA_Error_%,Overall_Error_%,Total_Runtime_Hours
+S. cerevisiae,38,22,16,10.701568847516725,229.49119080033478,102.82351493291378,4.953159602549341

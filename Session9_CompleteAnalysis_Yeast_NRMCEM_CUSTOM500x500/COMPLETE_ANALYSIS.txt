@@ -1,0 +1,9 @@
+============================================================
+COMPLETE ANALYSIS SUMMARY
+============================================================
+
+Organisms: yeast
+Mode: CUSTOM500x500
+Total runtime: 4.95 hours
+
+All analyses completed successfully! [OK]
